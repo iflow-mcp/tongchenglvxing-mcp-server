@@ -1,5 +1,5 @@
 {
-  "name": "@wuchubuzai/tongchenglvxing-mcp-server",
+  "name": "@iflow-mcp/tongchenglvxing-mcp-server",
   "version": "0.0.2",
   "description": "基于同程旅行网API接口二次封装的MCP Server服务，目前支持火车票查询和系统时间查询功能",
   "author": "爱海贼的无处不在",
